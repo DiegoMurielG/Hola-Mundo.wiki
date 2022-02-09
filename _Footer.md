@@ -1,1 +1,1 @@
-![Landscape](Landscape.jpg)
+![Landscape](../Landscape.jpg)
